@@ -50,7 +50,9 @@ evaluate_denoising_single(noisy_signal[0], cleaned_signals[0], fs, method_name="
 ---
 ## 📊 Output Usage
 
-<p align="center"> <img src="figures/output.png" alt="Output Figure" width="600"/> </p>
+<p align="center">
+  <img src="figures/output.png" alt="Output Figure" style="max-width:100%; height:auto;"/>
+</p>
 
 ---
 ## 📂 Notebook Structure

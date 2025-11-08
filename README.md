@@ -36,7 +36,7 @@ Metrics include **automatic qualitative assessment**: ✅ Good, ⚠️ Moderate,
 
 ```python
 # Generate a noisy signal
-clean_signal, noisy_signal, fs = generate_noisy_signal_for_knn()
+clean_signal, noisy_signal, fs = generate_noisy_signal_2()
 
 # Apply a filter (e.g., KNN Denoising)
 cleaned_signals = knn_filter(noisy_signal, k=5, search_radius=50)
